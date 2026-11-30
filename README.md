@@ -1,5 +1,7 @@
 # Avatar Vision
 
+[![CI](https://github.com/taksh1205/avatar-computer-vision/actions/workflows/ci.yml/badge.svg)](https://github.com/taksh1205/avatar-computer-vision/actions/workflows/ci.yml)
+
 ### Computer Vision Feature Engineering for Human–Robot Interaction Research
 
 **Python · OpenCV · NumPy · pandas · Jupyter · R / R Markdown · Research data engineering · Reproducible evaluation**
@@ -64,7 +66,7 @@ flowchart TD
 
 **4. A preserved research trail.** Five historical Jupyter notebooks and five R/R Markdown sources remain in `legacy/`. They are labeled exploratory because the original code contains female-only subsets, historical proxy attributes, and validation gaps. The tested utilities do not silently rewrite published-looking model results.
 
-**5. Runnable, privacy-safe quality gates.** Synthetic tests exercise mapping and condition coverage, invalid keys, missing references, restricted columns, pixel measures, filename parsing, measurement bounds and the new lab-approval inference gate. The rendered demo and feature dictionary are kept synchronized with code. GitHub Actions is configured for Python 3.11–3.13 (remote runs are not yet verified).
+**5. Runnable, privacy-safe quality gates.** Synthetic tests exercise mapping and condition coverage, invalid keys, missing references, restricted columns, pixel measures, filename parsing, measurement bounds and the new lab-approval inference gate. The rendered demo and feature dictionary are kept synchronized with code. GitHub Actions runs these checks on Python 3.11, 3.12 and 3.13; all three pass ([first remote run](https://github.com/taksh1205/avatar-computer-vision/actions/runs/45544449951)).
 
 ## Install and run
 
@@ -108,7 +110,7 @@ legacy/analysis/       Historical R and R Markdown analysis code
 analysis/              New guarded exploratory R analysis example (not executed)
 docs/assets/           Original synthetic SVG illustration (no original artwork)
 docs/                  Methods, data governance, integrity and reproducibility
-.github/workflows/     Public CI configuration (not yet executed remotely)
+.github/workflows/     Public CI (Python 3.11–3.13, passing)
 ```
 
 ## Research integrity and limitations

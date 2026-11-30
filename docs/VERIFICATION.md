@@ -21,7 +21,7 @@
 | Private source image naming | **192/192 parsed, 192 distinct, 0 outside catalog** | Rights-restricted original ZIP inspected in memory; these are 192 female avatar images |
 | Private source image decoding | **3 sampled images decoded and measured** | 1024×1024 BGR images, measured saturation within HSV bounds; no raw pixels redistributed |
 | R research analysis | **NOT EXECUTED** | R was not installed in the review environment; guarded exploratory R script is source-reviewed, not validated |
-| GitHub Actions CI | **CONFIGURED, NOT YET EXECUTED** | Workflow uses a three-Python-version matrix; verification requires GitHub runner after repository creation |
+| GitHub Actions CI | **PASS** | Three-Python-version matrix (3.11, 3.12, 3.13) passed on the first remote run: [run 45544449951](https://github.com/taksh1205/avatar-computer-vision/actions/runs/45544449951) at commit `a770e77` |
 | Full original research inference | **BLOCKED** | Eight session mapping statuses and the historical female-only feature issue need resolution before any inferential claim |
 
 ## What this proves
